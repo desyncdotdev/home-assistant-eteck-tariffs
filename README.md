@@ -4,8 +4,6 @@
 
 # Eteck Tariffs for Home Assistant
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
-
 Home Assistant integration that exposes the tariffs of your
 [Eteck](https://www.eteck.nl) heat network as sensors, so you can use them on
 dashboards and as price entities in the Energy dashboard.
@@ -27,9 +25,14 @@ Is your project or a new year missing? Adding it is a small YAML change, see
 
 ## Installation
 
-1. In HACS, open the menu → **Custom repositories**, add
-   `https://github.com/desyncdotdev/home-assistant-eteck-tariffs` with type **Integration**.
-2. Install **Eteck Tariffs** and restart Home Assistant.
+Use the Marketplace on Home Assistant 2026.11 and newer, or
+[HACS](https://hacs.xyz) on older versions. The button works for both.
+
+[![Open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=desyncdotdev&repository=home-assistant-eteck-tariffs&category=integration)
+
+1. Click the button, or go to **Settings → Marketplace** (or open HACS) and
+   search for **Eteck Tariffs**.
+2. Install it, then restart Home Assistant if asked.
 3. Go to **Settings → Devices & services → Add integration**, search for
    **Eteck Tariffs** and choose your project.
 
