@@ -3,6 +3,7 @@
   "packages": {
     ".": {
       "release-type": "simple",
+      "changelog-type": "github",
       "initial-version": "0.0.1",
       "bump-minor-pre-major": true,
       "extra-files": [
