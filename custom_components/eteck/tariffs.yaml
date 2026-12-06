@@ -32,8 +32,8 @@ keijzershof-en-tuindershof-pijnacker-nootdorp:
       variable:
         heating_per_gj: 40.97
         hot_water_per_m3: 6.88
-oku-house-amsterdam:
-  name: OKU House, Amsterdam
+oku-house-amsterdam-woningen:
+  name: OKU House, Amsterdam (woningen)
   years:
     2026:
       fixed_monthly:
