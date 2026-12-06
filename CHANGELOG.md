@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.0](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/compare/v0.2.1...v0.3.0) (2026-12-06)
+
+
+### ✨ Features
+
+* **tariffs:** add OKU House, Amsterdam (woningen) 2026 ([#41](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/41)) ([e038c7b](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/e038c7b928ceef29ba8180611d932b9d5ec438cc))
+
+
+### 📦 Dependencies
+
+* update github actions ([#40](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/40)) ([3310420](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/3310420d2482afc8700214f353b86825b57fd03f))
+
 ## [0.2.1](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/compare/v0.2.0...v0.2.1) (2026-12-05)
 
 
