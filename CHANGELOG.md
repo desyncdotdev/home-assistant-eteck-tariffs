@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.3.1](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/compare/v0.3.0...v0.3.1) (2026-12-10)
+
+
+### 📦 Dependencies
+
+* update dependency pytest-homeassistant to v2026.12.1 ([#45](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/45)) ([f5ad003](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/f5ad00388a9b365661a92336718e28ae386bcb90))
+* update dependency pytest-homeassistant to v2026.12.2 ([#49](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/49)) ([d94ba03](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/d94ba03cbb8976a02dc619dc0d5f1a3e43a4a806))
+* update dependency uv to v0.13.12 ([#46](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/46)) ([23ff21e](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/23ff21e9c2d0d5c68e41a7857d0ebf4ff7d19df1))
+
+
+### 🏗️ Build
+
+* keep Python on 3.14 and automerge pytest-homeassistant ([#48](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/48)) ([4f3f3e9](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/4f3f3e9f15f53504c91060fb04794af6d4e66023))
+
+
+### 🤖 CI
+
+* run the tests on ubuntu-latest ([#43](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/43)) ([f62a769](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/f62a76920def46fcdb1328ac4742898251d1ea37))
+
 ## [0.3.0](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/compare/v0.2.1...v0.3.0) (2026-12-06)
 
 
