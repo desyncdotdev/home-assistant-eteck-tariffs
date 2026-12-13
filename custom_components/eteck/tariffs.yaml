@@ -1,7 +1,7 @@
 # Eteck tariffs per project, per year. All amounts in EUR including VAT (btw),
 # taken from the "Product- en tarievenblad" Eteck publishes for each project.
 #
-# To add a project or a new year, see CONTRIBUTING.md. In short:
+# To add a project or a new year, see .github/CONTRIBUTING.md. In short:
 #   - project key: the project name in lowercase, spaces replaced by "-",
 #     other punctuation dropped
 #   - name: the project name exactly as printed on the tariff sheet
