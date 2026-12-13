@@ -22,7 +22,7 @@ nothing is fetched from the internet.
 | OKU House, Amsterdam (woningen) | 2026 |
 
 Is your project or a new year missing? Adding it is a small YAML change, see
-[CONTRIBUTING.md](CONTRIBUTING.md).
+[CONTRIBUTING.md](.github/CONTRIBUTING.md).
 
 ## Installation
 
