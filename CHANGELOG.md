@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.3.1](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/compare/v0.3.0...v0.3.1) (2026-12-19)
+
+
+### 🐛 Bug fixes
+
+* link to the contributing guide in .github ([#51](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/51)) ([dafde6a](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/dafde6a3c34012973cc9c039ab3f7a026e55eb06))
+
+
+### 📦 Dependencies
+
+* update dependency pytest-homeassistant to v2026.12.1 ([#45](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/45)) ([f5ad003](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/f5ad00388a9b365661a92336718e28ae386bcb90))
+* update dependency pytest-homeassistant to v2026.12.2 ([#49](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/49)) ([d94ba03](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/d94ba03cbb8976a02dc619dc0d5f1a3e43a4a806))
+* update dependency ruff to v0.17.7 ([#56](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/56)) ([09099b8](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/09099b8a6537617503459635b00b7499ed36c179))
+* update dependency uv to v0.13.12 ([#46](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/46)) ([23ff21e](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/23ff21e9c2d0d5c68e41a7857d0ebf4ff7d19df1))
+* update dependency uv to v0.13.13 ([#50](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/50)) ([098b94d](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/098b94d7fb8b4fc42e65038168609dec0415c244))
+* update dependency uv to v0.13.14 ([#57](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/57)) ([c0ced82](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/c0ced824af5e4bc2bfff437c3d4bcc8827563128))
+* update dependency uv to v0.13.15 ([#59](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/59)) ([d75e808](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/d75e80850429daf17e4ffb73bbacea4dfb23fee5))
+* update github actions ([#47](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/47)) ([8cdfb05](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/8cdfb057b39d3330e18853148eb07dba89e9f703))
+* update googleapis/release-please-action action to v5.0.1 ([#53](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/53)) ([831964a](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/831964a68942cc11a6978eb0d6e92a6557e69b4d))
+* update googleapis/release-please-action action to v5.0.2 ([#54](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/54)) ([86376f1](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/86376f119f794a68be21b3af657222bbeafc047c))
+* update jdx/mise-action action to v5.6.0 ([#52](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/52)) ([6896c54](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/6896c541de3438b0f9ab1a5379307065f0237e15))
+
+
+### 🏗️ Build
+
+* keep Python on 3.14 and automerge pytest-homeassistant ([#48](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/48)) ([4f3f3e9](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/4f3f3e9f15f53504c91060fb04794af6d4e66023))
+
+
+### 🤖 CI
+
+* check the workflows with arbitre ([#58](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/58)) ([42c1f2e](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/42c1f2eb589e1e1c75873ff7e15a269e4748e0bb))
+* run the tests on ubuntu-latest ([#43](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/issues/43)) ([f62a769](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/commit/f62a76920def46fcdb1328ac4742898251d1ea37))
+
 ## [0.3.0](https://github.com/desyncdotdev/home-assistant-eteck-tariffs/compare/v0.2.1...v0.3.0) (2026-12-06)
 
 
