@@ -31,10 +31,23 @@ def test_keijzershof_2026():
     assert tariffs.fixed_monthly_total == 87.18
 
 
+def test_keijzershof_2027():
+    tariffs = load_projects()[PROJECT].years[2027]
+    assert tariffs.fixed_monthly == {
+        "heat_pump_rental": 15.34,
+        "metering": 2.95,
+        "cooling": 18.78,
+        "heating": 56.99,
+    }
+    assert tariffs.variable == {"heating_per_gj": 59.31, "hot_water_per_m3": 9.96}
+    assert tariffs.fixed_monthly_total == 94.06
+
+
 def test_year_fallback():
     project = load_projects()[PROJECT]
     assert project.tariffs_for(2026).year == 2026
-    assert project.tariffs_for(2030).year == 2026
+    assert project.tariffs_for(2027).year == 2027
+    assert project.tariffs_for(2030).year == 2027
     assert project.tariffs_for(2020).year == 2026
 
 

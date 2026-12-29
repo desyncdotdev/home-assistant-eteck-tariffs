@@ -90,13 +90,13 @@ async def test_sensors(hass: HomeAssistant):
     assert not ir.async_get(hass).issues
 
 
-@pytest.mark.freeze_time("2027-02-01 12:00:00+00:00")
+@pytest.mark.freeze_time("2028-02-01 12:00:00+00:00")
 async def test_missing_year_falls_back_and_raises_issue(hass: HomeAssistant):
     await _setup(hass)
 
     state = hass.states.get(f"{PREFIX}_heating_price")
-    assert state.state == "40.97"
-    assert state.attributes["tariff_year"] == 2026
+    assert state.state == "59.31"
+    assert state.attributes["tariff_year"] == 2027
     assert ir.async_get(hass).async_get_issue(DOMAIN, f"outdated_tariffs_{PROJECT}")
 
 
