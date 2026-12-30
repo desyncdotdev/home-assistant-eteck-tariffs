@@ -1,6 +1,7 @@
 """Test the config flow and sensors."""
 
 from datetime import datetime
+from unittest.mock import patch
 
 import pytest
 from homeassistant.config_entries import SOURCE_USER
@@ -16,7 +17,7 @@ from pytest_homeassistant.common import (
 
 from custom_components.eteck.const import CONF_PROJECT, DOMAIN
 from custom_components.eteck.sensor import fixed_costs_between
-from custom_components.eteck.tariffs import load_projects
+from custom_components.eteck.tariffs import Project, YearTariffs, load_projects
 
 PROJECT = "keijzershof-en-tuindershof-pijnacker-nootdorp"
 PREFIX = "sensor.eteck_keijzershof_en_tuindershof_pijnacker_nootdorp"
@@ -111,6 +112,30 @@ async def test_refreshes_at_midnight(hass: HomeAssistant, freezer):
     async_fire_time_changed(hass, midnight)
     await hass.async_block_till_done()
     assert hass.states.get(f"{PREFIX}_heating_price").last_reported > before
+
+
+async def test_tariff_missing_from_the_new_year_is_unavailable(hass: HomeAssistant, freezer):
+    await hass.config.async_set_time_zone("Europe/Amsterdam")
+    fixed = {"heating": 50.0}
+    project = Project(
+        key=PROJECT,
+        name="Keijzershof en Tuindershof, Pijnacker-Nootdorp",
+        years={
+            2026: YearTariffs(2026, fixed, {"heating_per_gj": 40.0, "hot_water_per_m3": 8.0}),
+            2027: YearTariffs(2027, fixed, {"heating_per_gj": 60.0}),
+        },
+    )
+    freezer.move_to(_local(2026, 12, 31, 23, 59, 30))
+    with patch("custom_components.eteck.load_projects", return_value={PROJECT: project}):
+        await _setup(hass)
+    assert hass.states.get(f"{PREFIX}_heating_price").state == "40.0"
+    assert hass.states.get(f"{PREFIX}_hot_water_price").state == "8.0"
+
+    freezer.move_to(_local(2027, 1, 1))
+    async_fire_time_changed(hass, _local(2027, 1, 1))
+    await hass.async_block_till_done()
+    assert hass.states.get(f"{PREFIX}_heating_price").state == "60.0"
+    assert hass.states.get(f"{PREFIX}_hot_water_price").state == "unavailable"
 
 
 def _local(*args: int) -> datetime:

@@ -107,6 +107,11 @@ class EteckTariffSensor(SensorEntity):
         return self._project.tariffs_for(dt_util.now().year)
 
     @property
+    def available(self) -> bool:
+        """Return whether the tariff sheet of the current year has this tariff."""
+        return self.native_value is not None
+
+    @property
     def native_value(self) -> float | None:
         """Return the tariff for the current year."""
         return self._value_fn(self._tariffs)

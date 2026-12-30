@@ -50,7 +50,7 @@ for are created.
 | Fixed costs heating per month | EUR | Vaste kosten Warmte |
 | Total fixed costs per month | EUR | Sum of the above |
 | Accumulated … (one per fixed cost, plus the total) | EUR | The fixed costs charged so far |
-| Heating price | EUR/GJ | Levering ruimteverwarming per GJ |
+| Heating price | EUR/GJ | Levering ruimteverwarming (en opwarming tapwater) per GJ |
 | Hot water price | EUR/m³ | Opwarming tapwater per m³ |
 
 ## Cost calculations
@@ -71,6 +71,10 @@ The sensors follow the calendar year and switch to the new tariffs on 1 January.
 If the new year has not been added yet, the latest known tariffs stay in use,
 the `tariff_year` attribute shows which year they are from, and a repair
 notification is raised.
+
+A tariff that is not on the sheet of the current year is unavailable. For
+example, some sheets have one price per GJ for heating and hot water together:
+**Heating price** then covers both and **Hot water price** is unavailable.
 
 ## Development
 

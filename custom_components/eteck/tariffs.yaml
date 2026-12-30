@@ -9,6 +9,7 @@
 #       fixed_monthly: costs per month    (section "Vaste kosten")
 #       variable:      costs per unit     (section "Variabele kosten")
 #   - leave out "Overige kosten"
+#   - leave out lines that are not on the sheet; do not enter 0
 #
 # Allowed keys:
 #   fixed_monthly:
@@ -17,7 +18,8 @@
 #     cooling            Vaste kosten Koude
 #     heating            Vaste kosten Warmte
 #   variable:
-#     heating_per_gj     Levering ruimteverwarming per GJ
+#     heating_per_gj     Levering ruimteverwarming per GJ, or
+#                        Levering ruimteverwarming en opwarming tapwater per GJ
 #     hot_water_per_m3   Opwarming tapwater per m³
 
 keijzershof-en-tuindershof-pijnacker-nootdorp:
