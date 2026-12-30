@@ -61,3 +61,4 @@ oku-house-amsterdam-woningen:
         heating: 56.99
       variable:
         heating_per_gj: 59.31
+        hot_water_per_m3: 0.00
