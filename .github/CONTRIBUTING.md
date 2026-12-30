@@ -38,7 +38,9 @@ Rules:
   ones; keep the old years.
 - Amounts are in EUR **including VAT**, with a `.` as decimal separator.
 - Leave out the "Overige kosten" section.
-- Leave out lines your project does not have.
+- Leave out lines that are not on your sheet; do not enter `0`. If another year
+  of the project does have the line, its sensor is unavailable in the years
+  without it.
 
 | Key | Line on the tariff sheet |
 | --- | --- |
@@ -46,8 +48,11 @@ Rules:
 | `fixed_monthly.metering` | Meettarief |
 | `fixed_monthly.cooling` | Vaste kosten Koude |
 | `fixed_monthly.heating` | Vaste kosten Warmte |
-| `variable.heating_per_gj` | Levering ruimteverwarming per GJ |
+| `variable.heating_per_gj` | Levering ruimteverwarming per GJ, or Levering ruimteverwarming en opwarming tapwater per GJ |
 | `variable.hot_water_per_m3` | Opwarming tapwater per m³ |
+
+Some sheets have one price per GJ for heating and hot water together. Enter it
+as `heating_per_gj` and leave out `hot_water_per_m3`.
 
 If your sheet has a line under "Vaste kosten" or "Variabele kosten" that is not
 in this table, open an issue (attach the sheet) or add the key to `const.py`,
