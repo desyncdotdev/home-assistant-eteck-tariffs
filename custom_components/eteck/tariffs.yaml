@@ -55,3 +55,11 @@ oku-house-amsterdam-woningen:
       variable:
         heating_per_gj: 40.97
         hot_water_per_m3: 8.60
+    2027:
+      fixed_monthly:
+        heat_pump_rental: 15.34
+        metering: 2.95
+        cooling: 25.82
+        heating: 56.99
+      variable:
+        heating_per_gj: 59.31
